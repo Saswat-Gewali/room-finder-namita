@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoomFinders – Find Your Perfect Stay</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="MainCSS.css">
+</head>
+<body>
+
+<!-- =====================
+     NAVBAR
+===================== -->
+<nav class="navbar">
+  <img src="LOGO.png" alt="RoomFinders Logo" class="logo-img" width="250">
+
+  <button class="menu-toggle" id="mobile-menu" aria-label="Toggle navigation">
+  <i class="fas fa-bars"></i>
+  </button>
+
+
+  <ul class="nav-links" id="nav-list">
+    <li><a href="RoomFinders.html">Home</a></li>
+    <li><a href="#featured-rooms">Featured</a></li>
+    <li><a href="#how-it-works">How It Works</a></li>
+    <li><a href="Other_Files/About/about_html.html">About</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="Other_Files/Sign_Dash/Dashboard_html.html" class="btn-signin">Sign In</a></li>
+    <li>
+      <a href="Other_Files/List_your_property/Property_html.html" class="btn-list-room">
+        <i class="fas fa-plus-circle"></i> List Room
+      </a>
+    </li>
+  </ul>
+</nav>
+
+<!-- =====================
+     HERO
+===================== -->
+<header class="hero">
+  <div class="hero-content">
+    <h1>Find Your Perfect Stay : Room for Rent</h1>
+    <p>Search by location and room type to find the best deals</p>
+
+    <form class="search-container" aria-label="Search rooms">
+      <div class="search-field">
+        <span class="search-label">LOCATION</span>
+        <input type="text" placeholder="Guwahati, Jorhat..." aria-label="Location">
+      </div>
+
+      <div class="vertical-divider"></div>
+
+      <div class="search-field">
+        <span class="search-label">CATEGORY</span>
+        <select aria-label="Room type">
+          <option value="single">Single Room</option>
+          <option value="pg">Sharing / PG</option>
+          <option value="commercial">Commercial Space</option>
+        </select>
+      </div>
+
+      <div class="vertical-divider"></div>
+
+      <div class="search-field">
+        <span class="search-label">Preferred tenants</span>
+        <select aria-label="Preferred tenants">
+          <option value="girls">Girls Only</option>
+          <option value="boys">Boys Only</option>
+        </select>
+      </div>
+
+      <div class="vertical-divider"></div>
+
+      <div class="search-field">
+        <span class="search-label">BUDGET</span>
+        <select aria-label="Budget">
+          <option>Below ₹5,000</option>
+          <option>₹5,000 – ₹10,000</option>
+          <option>Above ₹10,000</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn-search-new">Search</button>
+    </form>
+  </div>
+</header>
+
+<!-- =====================
+     FEATURED ROOMS
+===================== -->
+<section class="section section-light" id="featured-rooms">
+  <h2 class="section-title">Featured Rooms</h2>
+  <div class="underline"></div>
+
+  <div class="room-grid">
+
+    <article class="room-card">
+      <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=500&q=60"
+           alt="Sharing Room">
+      <div class="room-info">
+        <h3>Sharing Room</h3>
+        <p><i class="fas fa-map-marker-alt"></i> Bamgaon, Biswanath</p>
+        <div class="room-price">₹5,018 <span class="price-unit">/month</span></div>
+        <a href="https://www.google.com/maps" target="_blank" class="map-link" rel="noopener noreferrer">View on Map</a>
+      </div>
+      <div class="room-actions">
+        <a href="Rooms/room1.html" class="btn-details">Details</a>
+        <a href="https://wa.me/919876543210" class="btn-whatsapp" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> Chat Now
+        </a>
+      </div>
+    </article>
+
+    <article class="room-card">
+      <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=500&q=60"
+           alt="Single Room">
+      <div class="room-info">
+        <h3>Single Room</h3>
+        <p><i class="fas fa-map-marker-alt"></i> Jail Road, Jorhat</p>
+        <div class="room-price">₹5,000 <span class="price-unit">/month</span></div>
+        <a href="#" class="map-link">View on Map</a>
+      </div>
+      <div class="room-actions">
+        <a href="#" class="btn-details">Details</a>
+        <a href="https://wa.me/919876543210" class="btn-whatsapp" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> Chat Now
+        </a>
+      </div>
+    </article>
+
+    <article class="room-card">
+      <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=500&q=60"
+           alt="Family Room">
+      <div class="room-info">
+        <h3>Family Room</h3>
+        <p><i class="fas fa-map-marker-alt"></i> Tezpur, Assam</p>
+        <div class="room-price">₹12,000 <span class="price-unit">/month</span></div>
+        <a href="#" class="map-link">View on Map</a>
+      </div>
+      <div class="room-actions">
+        <a href="#" class="btn-details">Details</a>
+        <a href="https://wa.me/919876543210" class="btn-whatsapp" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> Chat Now
+        </a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- =====================
+     HOW IT WORKS
+===================== -->
+<section class="section" id="how-it-works">
+  <h2 class="section-title">How It Works</h2>
+  <div class="underline"></div>
+
+  <div class="work-grid">
+    <div class="work-item">
+      <i class="fas fa-search-location"></i>
+      <h3>1. Search</h3>
+      <p>Find rooms in your preferred location and budget with ease.</p>
+    </div>
+    <div class="work-item">
+      <i class="fas fa-id-badge"></i>
+      <h3>2. Contact</h3>
+      <p>Contact property owners directly without any brokerage fees.</p>
+    </div>
+    <div class="work-item">
+      <i class="fas fa-home"></i>
+      <h3>3. Move In</h3>
+      <p>Visit the property, finalize the deal, and move into your new home!</p>
+    </div>
+  </div>
+</section>
+
+<!-- =====================
+     FAQ
+===================== -->
+<section class="section section-light" id="faq">
+  <h2 class="section-title">Common Questions (FAQ)</h2>
+  <div class="underline"></div>
+
+  <div class="faq-wrapper">
+    <div class="faq-item">
+      <div class="faq-question">
+        Is there any brokerage fee?
+        <i class="fas fa-chevron-down"></i>
+      </div>
+      <div class="faq-answer">
+        No, we are a 100% brokerage-free platform. You connect directly with owners.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        How do I contact a property owner?
+        <i class="fas fa-chevron-down"></i>
+      </div>
+      <div class="faq-answer">
+        Once you sign in, you can see the contact details of the owner on the room listing page.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        Can I list my own property?
+        <i class="fas fa-chevron-down"></i>
+      </div>
+      <div class="faq-answer">
+        Yes! Click on "List Your Room" in the menu or footer to post your ad.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================
+     CONTACT
+===================== -->
+<section class="section" id="contact">
+  <h2 class="section-title">Get In Touch</h2>
+  <div class="underline"></div>
+
+  <div class="contact-wrapper">
+    <div>
+      <h3>Have questions?</h3>
+      <p class="contact-text">
+        Reach out to us if you need help finding a room or want to list your property.
+      </p>
+      <p><strong>📍 Location:</strong>
+        <a href="https://maps.app.goo.gl/sL7m1QQscP4oHPX37" target="_blank" class="map-link" rel="noopener">
+          Biswanath Chariali, Assam, India (view map)
+        </a>
+      </p>
+      <p><strong>📞 Phone:</strong> +91 98765 43210</p>
+      <p><strong>✉️ Email:</strong> assamroomfinders@gmail.com</p>
+    </div>
+
+    <form class="contact-form" id="contactForm" novalidate>      
+      <input type="text" id="userName" name="name" placeholder="Your full name" required>
+      <input type="email" id="userEmail" name="email" placeholder="you@example.com" required>
+      <textarea id="userMessage" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+      <button type="submit" class="btn-send">Send Message</button>    
+    </form>
+  </div>
+</section>
+
+<!-- =====================
+     FOOTER
+===================== -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <h3 class="footer-logo">RoomFinders</h3>
+      <p class="footer-text">
+        The most trusted platform in Assam to find affordable rooms without any brokerage fees.
+      </p>
+    </div>
+
+    <div>
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="Other_Files/List_your_property/Property_html.html">List Your Room</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Use</a></li>
+        <li><a href="Other_Files/Admin/admin_html.html">Admin</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Social Media</h4>
+      <p><a href="https://www.facebook.com/YOUR_PAGE_LINK" target="_blank">Facebook</a></p>
+      <p><a href="https://www.instagram.com/YOUR_INSTAGRAM_LINK" target="_blank">Instagram</a></p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 RoomFinders. All Rights Reserved. Made in Assam 🇮🇳
+  </div>
+</footer>
+
+<!-- JS -->
+<script src="MainJava.js" defer></script>
+</body>
+</html>
