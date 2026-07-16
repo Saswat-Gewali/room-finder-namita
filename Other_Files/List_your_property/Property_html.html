@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>List Your Property - RoomFinders</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="Property_css.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <img src="../../LOGO.png" alt="RoomFinders Logo" class="logo-img" width="260">
+  <a href="../../RoomFinders.html" class="btn-back-home">Home</a>
+</nav>
+
+<div class="form-container">
+  <div class="form-header">
+    <h2>List Your Property</h2>
+    <div class="underline"></div>
+    <p>Fill in the details to reach thousands of tenants.</p>
+  </div>
+
+  <form class="listing-form" id="propertyForm" novalidate>
+
+   <div class="full-width input-group">
+  <label for="ownerName">Owner Name</label>
+  <input
+      type="text"
+      id="ownerName"
+      name="ownerName"
+      placeholder="Enter Owner Name"
+      required>
+</div>
+
+<div class="full-width input-group">
+  <label for="title">Property Title</label>
+  <input
+      type="text"
+      id="title"
+      name="title"
+      placeholder="Enter Property Title"
+      required>
+</div>
+
+    <div class="input-group">
+      <label for="type">Property Type</label>
+      <select id="type" name="type" required>
+        <option value="" disabled selected>Select Type</option>
+        <option value="single">Single Room</option>
+        <option value="pg">Sharing / PG</option>
+        <option value="commercial">Commercial Space</option>
+      </select>
+    </div>
+
+    <div class="input-group">
+      <label for="rent">Monthly Rent (₹)</label>
+      <input type="number" id="rent" name="rent" min="1" required>
+    </div>
+
+    <div class="input-group">
+      <label for="tenants">Preferred Tenants</label>
+      <select id="tenants" name="tenants" required>
+        <option value="" disabled selected>Select</option>
+        <option value="girls">Girls Only</option>
+        <option value="boys">Boys Only</option>
+        <option value="any">Anyone</option>
+      </select>
+    </div>
+
+    <div class="input-group">
+      <label for="contact">Contact Number</label>
+      <input type="tel" id="contact" name="contact"
+             pattern="[6-9]{1}[0-9]{9}"
+             maxlength="10"
+             required>
+    </div>
+
+    <div class="full-width input-group">
+      <label for="whatsapp">
+        <i class="fab fa-whatsapp"></i> WhatsApp Number
+      </label>
+      <div class="inline-row">
+        <input type="tel" id="whatsapp" name="whatsapp" maxlength="10">
+        <button type="button" class="btn-green" id="testWhatsapp">Test Chat</button>
+      </div>
+    </div>
+
+    <div class="full-width input-group">
+      <label for="address">Full Location / Address</label>
+      <input type="text" id="address" name="address" required>
+    </div>
+
+    <div class="full-width input-group">
+      <label for="mapLink">
+        <i class="fas fa-map-marked-alt"></i> Google Maps Location Link
+      </label>
+      <div class="inline-row">
+        <input type="url" id="mapLink" name="mapLink">
+        <button type="button" class="btn-blue" id="testMapBtn">
+          <i class="fas fa-external-link-alt"></i> Test Map
+        </button>
+      </div>
+    </div>
+
+    <div class="full-width">
+      <label class="amenities-title">Available Amenities</label>
+      <div class="amenities-grid">
+        <label><input type="checkbox" value="Water"> 24/7 Water</label>
+        <label><input type="checkbox" value="Parking"> Parking</label>
+        <label><input type="checkbox" value="CCTV"> CCTV</label>
+        <label><input type="checkbox" value="Inverter"> Inverter</label>
+        <label><input type="checkbox" value="AC"> AC</label>
+        <label><input type="checkbox" value="WiFi"> Wi-Fi</label>
+        <label><input type="checkbox" value="Others"> Others</label>
+      </div>
+    </div>
+
+    <div class="full-width input-group">
+      <label for="description">Brief Description</label>
+      <textarea id="description" name="description" rows="3"></textarea>
+    </div>
+
+    <div class="full-width input-group">
+      <label>Property Photos (Max 5)</label>
+      <div class="photo-upload-container" id="uploadBox">
+        <i class="fas fa-camera"></i>
+        <p>Click to upload images</p>
+        <input type="file" id="photoInput" hidden multiple accept="image/*">
+      </div>
+      <div id="imagePreview"></div>
+    </div>
+
+    <button type="submit" class="full-width btn-submit">Post Listing Now</button>
+  </form>
+</div>
+
+<div class="footer-back">
+  <a href="../../RoomFinders.html">
+    <i class="fas fa-arrow-left"></i> Back to Home Page
+  </a>
+</div>
+
+<script src="Property_js.js"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoomFinders Admin Panel</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="admin_css.css">
+</head>
+<body>
+
+<!-- =====================
+     LOGIN SECTION
+===================== -->
+<section id="login-section">
+  <div class="login-card">
+    <div class="login-icon"><i class="fas fa-user-shield"></i></div>
+    <h2>Room<span>Finders</span> Admin</h2>
+    <p class="login-subtitle">Enter your secure login details</p>
+
+    <form id="login-form">
+      <div class="input-group">
+        <label for="email">Admin Email</label>
+        <input type="email" id="email" placeholder="admin@roomfinders.com" required>
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="••••••••" required>
+      </div>
+
+      <button type="submit" class="btn-login">Login to Dashboard</button>
+    </form>
+
+    <div class="auth-footer">
+      New Admin?
+      <a href="#" id="create-account">Create Account</a>
+    </div>
+
+    <p class="auth-links">
+      <a href="#">Forgot Password?</a> |
+      <a href="#">Request Access</a>
+    </p>
+
+    <a href="../../RoomFinders.html" class="back-home">← Back to Main Website</a>
+  </div>
+</section>
+
+<!-- =====================
+     DASHBOARD SECTION
+===================== -->
+<section id="dashboard-section">
+  <nav class="sidebar">
+    <h2>Room<span>Finders</span></h2>
+
+    <ul class="menu-list">
+      <li class="menu-item active" data-page="dashboard"><i class="fas fa-chart-line"></i> <span>Dashboard</span></li>
+      <li class="menu-item" data-page="rooms"><i class="fas fa-bed"></i> <span>Rooms</span></li>
+      <li class="menu-item" data-page="bookings"><i class="fas fa-calendar-alt"></i> <span>Bookings</span></li>
+      <li class="menu-item" data-page="customers"><i class="fas fa-users"></i> <span>Customers</span></li>
+      <li class="menu-item" data-page="settings"><i class="fas fa-cog"></i> <span>Settings</span></li>
+
+      <li class="logout" id="logout-btn">
+        <i href="../../RoomFinders.html" class="fas fa-sign-out-alt"></i> <span>Logout</span>
+      </li>
+    </ul>
+  </nav>
+
+  <main class="main-content">
+
+    <!-- ===== DASHBOARD PAGE ===== -->
+    <section class="page active-page" id="page-dashboard">
+      <header class="header">
+        <div>
+          <h1>Overview Dashboard</h1>
+          <p>Welcome, Admin! Check your latest updates.</p>
+        </div>
+        <img src="https://ui-avatars.com/api/?name=Admin&background=ff4d4d&color=fff" alt="Admin Avatar" class="avatar">
+      </header>
+
+      <section class="stats-grid">
+        <div class="stat-card">
+          <i class="fas fa-hotel"></i>
+          <div>
+            <h3 id="totalRooms">0</h3>
+            <p>Total Rooms</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <i class="fas fa-clock"></i>
+          <div>
+            <h3 id="pendingRequests">0</h3>
+            <p>Pending Requests</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <i class="fas fa-user-check"></i>
+          <div>
+            <h3 id="activeUsers">0</h3>
+            <p>Active Users</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <i class="fas fa-wallet"></i>
+          <div>
+            <h3 id="earnings">₹0</h3>
+            <p>Earnings</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="recent-table-card">
+        <h3>Pending Approvals</h3>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Customer Name</th>
+                <th>Room Type</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+
+            <tbody id="pending-table">
+              <!-- Filled by JS -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <!-- ===== ROOMS PAGE ===== -->
+    <section class="page" id="page-rooms">
+      <h2>Rooms Management</h2>
+      <p>All room listings submitted by users will appear here.</p>
+    </section>
+
+    <!-- ===== BOOKINGS PAGE ===== -->
+    <section class="page" id="page-bookings">
+      <h2>Bookings</h2>
+      <p>All bookings will be managed here.</p>
+    </section>
+
+    <!-- ===== CUSTOMERS PAGE ===== -->
+    <section class="page" id="page-customers">
+      <h2>Customers</h2>
+      <p>Registered users will appear here.</p>
+    </section>
+
+    <!-- ===== SETTINGS PAGE ===== -->
+    <section class="page" id="page-settings">
+      <h2>Settings</h2>
+      <p>Admin profile & system settings.</p>
+    </section>
+
+  </main>
+</section>
+
+<!-- JS -->
+<script src="admin_js.js"></script>
+</body>
+</html>
